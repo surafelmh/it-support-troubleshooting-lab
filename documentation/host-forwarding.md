@@ -2,7 +2,6 @@
 
 [Lab overview](../README.md) · [Network topology](network-topology.md)
 
-**Actual lab issue · Retrospective · Connectivity restored with a runtime change**
 
 Ubuntu stalled during `sudo apt update`. The first error I noticed was an unreachable IPv6 address. Examining the full output then also showed me that connections to IPv4 addresses were timing out too. Forcing IPv4 alone would not explain or address those failures.
 
